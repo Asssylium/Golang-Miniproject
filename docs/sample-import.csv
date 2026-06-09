@@ -1,0 +1,6 @@
+username,email,password,role
+alice_smith,alice@example.com,Password123!,member
+bob_jones,bob@example.com,Password123!,member
+carol_white,carol@example.com,Password123!,manager
+dave_brown,dave@example.com,Password123!,member
+eve_davis,eve@example.com,Password123!,member

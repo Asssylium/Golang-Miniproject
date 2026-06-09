@@ -1,0 +1,11 @@
+username,email,password,role
+alice_manager,alice@example.com,password123,manager
+bob_member,bob@example.com,password123,member
+charlie_member,charlie@example.com,password123,member
+david_manager,david@example.com,password123,manager
+eve_member,eve@example.com,password123,member
+frank_member,frank@example.com,password123,member
+grace_manager,grace@example.com,password123,manager
+henry_member,henry@example.com,password123,member
+iris_member,iris@example.com,password123,member
+jack_manager,jack@example.com,password123,manager
